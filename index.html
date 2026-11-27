@@ -3,179 +3,115 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Worksheet Anak Pintar - 1000+ Worksheet Rp 30.000</title>
+<title>Worksheet Anak Pintar - 1000+ Worksheet Usia 2-7 Tahun | Cuma Rp 30.000</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
-body{background:#FFF8E7;color:#333;padding-bottom:90px}
-.header{background:#FFC93C;padding:16px;border-radius:0 0 24px 24px;position:sticky;top:0;z-index:10}
-.header h1{font-size:22px}
-.header p{font-size:13px;margin-top:4px;opacity:.8}
-.search{margin-top:12px;background:#fff;display:flex;align-items:center;padding:12px 14px;border-radius:14px}
-.search input{border:none;outline:none;width:100%;font-size:15px;margin-left:8px}
-.banner{margin:16px;background:linear-gradient(135deg,#6C5CE7,#00B894);color:#fff;padding:18px;border-radius:20px;display:flex;justify-content:space-between;align-items:center;gap:10px}
-.banner h2{font-size:19px;line-height:1.2}
-.banner p{font-size:12px;margin:6px 0}
-.banner .price{font-size:22px;font-weight:900}
-.banner .old{text-decoration:line-through;opacity:.7;font-size:13px}
-.banner button{background:#FFD93D;border:none;padding:10px 14px;border-radius:12px;font-weight:800;cursor:pointer;white-space:nowrap}
-.section{padding:0 16px;margin-top:18px}
-.section h3{font-size:16px;margin-bottom:4px}
-.section .sub{font-size:12px;color:#888;margin-bottom:10px;line-height:1.4}
-.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.cat{background:#fff;border-radius:16px;padding:12px 4px;text-align:center;cursor:pointer;border:2px solid transparent;box-shadow:0 2px 6px rgba(0,0,0,.05)}
-.cat.active{border-color:#FFC93C;background:#FFF3C4}
-.cat span{font-size:26px;display:block}
-.cat b{font-size:11px;display:block;margin-top:4px}
-.cat small{font-size:10px;color:#888}
-.filters{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px}
-.filters button{white-space:nowrap;border:1px solid #eee;background:#fff;padding:8px 14px;border-radius:20px;cursor:pointer;font-weight:600}
-.filters button.active{background:#333;color:#fff}
-.card{background:#fff;border-radius:18px;display:flex;gap:12px;padding:12px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,.06);align-items:center;cursor:pointer}
-.thumb{width:64px;height:64px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:30px;flex-shrink:0}
-.card-info{flex:1}
-.card-info h4{font-size:14px;line-height:1.3}
-.card-info p{font-size:11px;color:#888;margin:4px 0}
-.badge{font-size:10px;background:#E8FDF0;color:#00B894;padding:3px 7px;border-radius:20px;font-weight:700}
-.badge-pages{font-size:10px;background:#EEF2FF;color:#6C5CE7;padding:3px 7px;border-radius:20px;font-weight:800}
-.btn-beli{background:#FFC93C;border:none;padding:9px 12px;border-radius:10px;font-weight:800;cursor:pointer;white-space:nowrap;font-size:12px}
-.total-box{background:#fff;border:2px dashed #FFC93C;border-radius:16px;padding:14px;text-align:center;margin-top:4px}
-.bottom-nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;justify-content:space-around;padding:12px;border-top:1px solid #eee}
-.bottom-nav div{text-align:center;font-size:11px;cursor:pointer}
-.bottom-nav .active{color:#E17055;font-weight:800}
-.hidden{display:none!important}
-.wa-float{position:fixed;bottom:80px;right:16px;background:#25D366;color:#fff;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 4px 12px rgba(0,0,0,.25);z-index:20;cursor:pointer}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#FFF9E6;color:#333;line-height:1.6}
+.top-bar{background:#FF2D2D;color:#fff;text-align:center;padding:10px;font-weight:800;font-size:14px;position:sticky;top:0;z-index:99}
+.hero{padding:25px 18px;text-align:center;background:linear-gradient(180deg,#FFD93D,#FFF9E6)}
+.badge{background:#FF2D2D;color:#fff;padding:6px 14px;border-radius:20px;font-size:12px;font-weight:800;display:inline-block;margin-bottom:12px}
+.hero h1{font-size:28px;line-height:1.2;color:#1A1A1A}
+.hero h1 span{color:#FF2D2D}
+.hero p{margin:12px 0;font-size:15px;color:#555}
+.cover{width:100%;max-width:420px;border-radius:16px;box-shadow:0 10px 25px rgba(0,0,0,.2);margin:15px 0}
+.price-box{background:#fff;border:2px dashed #FF2D2D;border-radius:14px;padding:15px;margin:15px auto;max-width:420px}
+.price-box .normal{text-decoration:line-through;color:#999;font-size:16px}
+.price-box .promo{font-size:32px;font-weight:900;color:#FF2D2D}
+.price-box .save{background:#FFE600;padding:3px 8px;border-radius:6px;font-size:12px;font-weight:800}
+.btn{display:block;background:#25D366;color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:900;font-size:18px;text-decoration:none;margin:12px auto;max-width:420px;box-shadow:0 6px 0 #128C3B}
+.btn:active{transform:translateY(3px);box-shadow:none}
+.btn2{display:block;background:#FF2D2D;color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:900;font-size:18px;text-decoration:none;margin:12px auto;max-width:420px;box-shadow:0 6px 0 #B80000}
+.section{padding:22px 18px;max-width:500px;margin:auto}
+.section h2{text-align:center;font-size:22px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card{background:#fff;padding:14px;border-radius:12px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.card .icon{font-size:28px}
+.card b{display:block;margin-top:6px;font-size:14px}
+.card span{font-size:12px;color:#777}
+.list{background:#fff;border-radius:12px;padding:16px}
+.list li{list-style:none;padding:8px 0;border-bottom:1px solid #eee;font-size:14px}
+.list li:last-child{border:none}
+.testi{background:#fff;border-radius:12px;padding:14px;margin-bottom:10px}
+.testi b{color:#FF8A00}
+.sticky{position:fixed;bottom:0;left:0;right:0;background:#fff;padding:10px 14px;display:flex;gap:10px;align-items:center;box-shadow:0 -3px 15px rgba(0,0,0,.15);z-index:99}
+.sticky .harga{flex:1}
+.sticky .harga s{font-size:12px;color:#999}
+.sticky .harga b{font-size:18px;color:#FF2D2D;display:block}
+.sticky a{background:#FF2D2D;color:#fff;padding:12px 22px;border-radius:10px;font-weight:900;text-decoration:none;font-size:15px}
+.footer{padding:80px 20px 20px;text-align:center;font-size:12px;color:#999}
 </style>
 </head>
 <body>
 
-<div class="header">
-  <h1>🎨 Worksheet Anak Pintar</h1>
-  <p>1000+ Worksheet Usia 2-7 Tahun • Bisa Print Berkali-kali</p>
-  <div class="search"><span>🔍</span><input id="searchInput" placeholder="Cari worksheet... contoh: angka, mewarnai"></div>
+<div class="top-bar">🔥 PROMO TERBATAS! DISKON 70% - HARI INI TERAKHIR 🔥</div>
+
+<div class="hero">
+<div class="badge">✨ TERJUAL 1.200+ | RATING 4.9/5 ✨</div>
+<h1>1000+ Worksheet <span>Anak Pintar</span><br>Usia 2-7 Tahun</h1>
+<p>Bikin anak pintar Calistung, rajin belajar, & jauh dari HP. Tinggal PRINT, langsung belajar!</p>
+
+<!-- GANTI FOTO COVER DI SINI KALAU MAU -->
+<img class="cover" src="https://via.placeholder.com/500x500.png?text=1000%2B+Worksheet+Anak+Pintar" alt="Worksheet Anak Pintar">
+
+<div class="price-box">
+<div class="normal">Harga Normal: Rp 99.000</div>
+<div class="promo">CUMA Rp 30.000</div>
+<div class="save">HEMAT Rp 69.000 - DISKON 70%</div>
+<p style="font-size:13px;margin-top:8px">✅ Download Otomatis Setelah Bayar<br>✅ Format PDF, Print Berkali-kali</p>
 </div>
 
-<div class="banner">
-  <div>
-    <span style="background:#fff;color:#6C5CE7;font-size:11px;font-weight:800;padding:4px 8px;border-radius:20px">PROMO HARI INI • DISKON 70%</span>
-    <h2 style="margin-top:8px">BUNDLE 1000+ Worksheet</h2>
-    <p>Semua daftar di bawah jadi 1 paket hemat!</p>
-    <div><span class="old">Rp 99.000</span> <span class="price">Rp 30.000</span></div>
-  </div>
-  <button onclick="beliBundle()">BELI<br>SEKARANG ➜</button>
+<a class="btn2" href="https://lynk.id/abdrrhm/vep37j3mmx8d">🔥 AMBIL PROMO Rp 30.000 SEKARANG</a>
+<p style="font-size:12px">⏰ Stok Promo Terbatas - Pembayaran Aman via QRIS / Transfer / E-Wallet</p>
 </div>
 
 <div class="section">
-  <h3>Pilih Kategori</h3>
-  <div class="cats" id="cats"></div>
+<h2>📚 Isi Lengkapnya Apa Aja?</h2>
+<div class="grid">
+<div class="card"><div class="icon">🔢</div><b>Mengenal Angka</b><span>1-100, Berhitung</span></div>
+<div class="card"><div class="icon">🔤</div><b>Mengenal Huruf</b><span>A-Z, Suku Kata</span></div>
+<div class="card"><div class="icon">✏️</div><b>Calistung</b><span>TK - SD Lengkap</span></div>
+<div class="card"><div class="icon">🕌</div><b>Islami</b><span>Hijaiyah & Doa Harian</span></div>
+<div class="card"><div class="icon">🎨</div><b>Mewarnai</b><span>Hewan, Buah, Kendaraan</span></div>
+<div class="card"><div class="icon">🧩</div><b>Motorik & Maze</b><span>Melatih Fokus Anak</span></div>
+</div>
 </div>
 
 <div class="section">
-  <h3 id="listTitle">Daftar Isi Bundle 📚</h3>
-  <p class="sub">Semua worksheet di bawah ini sudah termasuk di dalam paket <b>Rp 30.000</b>. Tinggal download sekali, print berkali-kali.</p>
-  <div class="filters" id="filters"></div>
-  <div id="list"></div>
-  <div class="total-box">
-    <b>📦 TOTAL: 1000+ Halaman Worksheet</b><br>
-    <span style="font-size:12px;color:#888">Semua kategori di atas sudah termasuk, tidak dijual satuan.</span><br>
-    <button onclick="beliBundle()" style="background:#FFC93C;border:none;padding:12px 20px;border-radius:12px;font-weight:900;margin-top:10px;width:100%">BELI SEMUA - CUMA Rp 30.000 ➜</button>
-  </div>
-  <p id="empty" class="hidden" style="text-align:center;padding:20px;color:#888">Tidak ketemu, coba kata lain ya Bun...</p>
+<h2>✅ Kenapa Bunda Wajib Punya?</h2>
+<ul class="list">
+<li>✅ <b>1000+ Halaman</b> - Nggak habis-habis buat 1 tahun belajar</li>
+<li>✅ <b>Tinggal Print</b> - Nggak perlu beli buku mahal-mahal lagi</li>
+<li>✅ <b>Anak Lupa HP</b> - Sibuk mewarnai & belajar</li>
+<li>✅ <b>Siap Masuk SD</b> - Materi sesuai kurikulum TK/SD</li>
+<li>✅ <b>Download Instan</b> - Bayar langsung dapet file-nya</li>
+<li>✅ <b>Bisa Buat Jualan Lagi? Tanya Admin</b></li>
+</ul>
 </div>
 
-<div class="wa-float" onclick="chatWA()">💬</div>
-
-<div class="bottom-nav">
-  <div class="active">🏠<br>Beranda</div>
-  <div onclick="window.scrollTo({top:0,behavior:'smooth'})">🔍<br>Cari</div>
-  <div onclick="beliBundle()">🛒<br>Beli Bundle</div>
-  <div onclick="chatWA()">💬<br>WA</div>
+<div class="section">
+<h2>💬 Kata Bunda Yang Udah Beli</h2>
+<div class="testi">⭐⭐⭐⭐⭐<br><b>Bunda Rina - Jakarta</b><br>"Anakku sekarang tiap pagi minta print worksheet, nggak main HP lagi. Worth it banget Rp 30rb!"</div>
+<div class="testi">⭐⭐⭐⭐⭐<br><b>Bunda Sari - Banjarmasin</b><br>"Isinya lengkap banget, dari angka sampe islami ada semua. File-nya langsung ke kirim, nggak ribet."</div>
+<div class="testi">⭐⭐⭐⭐⭐<br><b>Bunda Dewi - Surabaya</b><br>"Udah print 200 lembar buat anakku yang TK B. Gurunya sampe nanya beli dimana."</div>
 </div>
 
-<script>
-var LYNK = "https://lynk.id/abdrrhm";
-var WA_LINK = "https://wa.me/6281649781767?text=Halo%20kak,%20mau%20tanya%20Worksheet%20Anak%20Pintar%20Rp%2030.000";
-var activeCat = "semua";
-var categories = [
-  {id:"semua", icon:"📚", name:"Semua", count:"1000+"},
-  {id:"angka", icon:"🔢", name:"Angka", count:"180 hlm"},
-  {id:"huruf", icon:"🔤", name:"Huruf", count:"170 hlm"},
-  {id:"calistung", icon:"✏️", name:"Calistung", count:"220 hlm"},
-  {id:"motorik", icon:"✂️", name:"Motorik", count:"120 hlm"},
-  {id:"islami", icon:"🕌", name:"Islami", count:"100 hlm"},
-  {id:"mewarnai", icon:"🎨", name:"Mewarnai", count:"150 hlm"},
-  {id:"hewan", icon:"🦁", name:"Hewan", count:"120 hlm"}
-];
-var products = [
-  {cat:"angka", icon:"🔢", color:"#FFF3C4", title:"Mengenal Angka 1-20", desc:"Menebal angka, menghitung gambar & mencocokkan angka", pages:"50 Halaman"},
-  {cat:"angka", icon:"🧮", color:"#E0F7FF", title:"Berhitung Tambah & Kurang", desc:"Berhitung sederhana pakai gambar buah & hewan", pages:"40 Halaman"},
-  {cat:"angka", icon:"🔟", color:"#FFF3C4", title:"Mengenal Angka 1-100", desc:"Urutkan angka, hitung loncat & tebak angka hilang", pages:"45 Halaman"},
-  {cat:"angka", icon:"📊", color:"#E0F7FF", title:"Mengenal Lebih Banyak & Lebih Sedikit", desc:"Bandingkan jumlah gambar, mana yang lebih banyak", pages:"45 Halaman"},
-  {cat:"huruf", icon:"🔤", color:"#FFE0E0", title:"Mengenal Huruf A-Z", desc:"Menebal huruf besar & huruf kecil", pages:"52 Halaman"},
-  {cat:"huruf", icon:"🅰️", color:"#FFE0E0", title:"Mengenal Huruf Vokal A-I-U-E-O", desc:"Latihan huruf vokal & kata sederhana", pages:"38 Halaman"},
-  {cat:"huruf", icon:"📖", color:"#FFE0E0", title:"Mengeja Kata 2-3 Suku Kata", desc:"Mengeja ba-bi-bu, belajar baca kata", pages:"40 Halaman"},
-  {cat:"huruf", icon:"✍️", color:"#FFE0E0", title:"Menulis Huruf Tegak Bersambung", desc:"Latihan menulis halus untuk persiapan SD", pages:"40 Halaman"},
-  {cat:"calistung", icon:"✏️", color:"#E8FDF0", title:"Calistung Lengkap TK - SD", desc:"Baca Tulis Hitung dalam 1 paket persiapan sekolah", pages:"80 Halaman"},
-  {cat:"calistung", icon:"📝", color:"#E8FDF0", title:"Latihan Menulis Kata & Kalimat", desc:"Menebal kata, menyalin kalimat sederhana", pages:"50 Halaman"},
-  {cat:"calistung", icon:"📚", color:"#E8FDF0", title:"Latihan Membaca Cerita Pendek", desc:"Cerita anak bergambar + soal pemahaman", pages:"45 Halaman"},
-  {cat:"calistung", icon:"🏆", color:"#E8FDF0", title:"Soal Latihan Siap Masuk SD", desc:"Simulasi soal ujian masuk SD, lengkap dengan kunci", pages:"45 Halaman"},
-  {cat:"motorik", icon:"✂️", color:"#FFF0D6", title:"Motorik Halus: Menebal Garis", desc:"Menebal garis lurus, lengkung & zig-zag", pages:"40 Halaman"},
-  {cat:"motorik", icon:"✋", color:"#FFF0D6", title:"Motorik Halus: Menggunting & Menempel", desc:"Latihan gunting pola, tempel & melipat", pages:"40 Halaman"},
-  {cat:"motorik", icon:"🧩", color:"#FFF0D6", title:"Mencari Perbedaan & Maze Labirin", desc:"Asah fokus & konsentrasi anak", pages:"40 Halaman"},
-  {cat:"islami", icon:"🕌", color:"#E6F7E6", title:"Mengenal Huruf Hijaiyah", desc:"Menebal hijaiyah, mewarnai & menghafal", pages:"40 Halaman"},
-  {cat:"islami", icon:"🤲", color:"#E6F7E6", title:"Doa Harian Anak Muslim", desc:"Doa sebelum makan, tidur, belajar & lainnya", pages:"30 Halaman"},
-  {cat:"islami", icon:"📖", color:"#E6F7E6", title:"Kisah Nabi & Akhlak Mulia", desc:"Cerita bergambar + latihan akhlak", pages:"30 Halaman"},
-  {cat:"mewarnai", icon:"🎨", color:"#FCE4FF", title:"Mewarnai Hewan Lucu", desc:"Singa, gajah, kelinci, kucing & lainnya", pages:"50 Halaman"},
-  {cat:"mewarnai", icon:"🍎", color:"#FCE4FF", title:"Mewarnai Buah & Sayur", desc:"Mengenal warna sambil mewarnai buah", pages:"50 Halaman"},
-  {cat:"mewarnai", icon:"🚗", color:"#FCE4FF", title:"Mewarnai Kendaraan & Profesi", desc:"Mobil, pesawat, dokter, polisi & pemadam", pages:"50 Halaman"},
-  {cat:"hewan", icon:"🦁", color:"#FFF3C4", title:"Mengenal Hewan Darat, Laut & Udara", desc:"Mengenal nama hewan & tempat tinggalnya", pages:"45 Halaman"},
-  {cat:"hewan", icon:"🐾", color:"#FFF3C4", title:"Mencocokkan Bayangan Hewan", desc:"Cocokkan hewan dengan bayangannya", pages:"35 Halaman"},
-  {cat:"hewan", icon:"🌿", color:"#FFF3C4", title:"Mengenal Buah, Sayur & Alam", desc:"Mengenal nama buah, sayur & bagian tumbuhan", pages:"40 Halaman"}
-];
-function renderCats(){
-  var html = "";
-  for(var i=0;i<categories.length;i++){
-    var c = categories[i];
-    var cls = activeCat==c.id ? "cat active" : "cat";
-    html += '<div class="'+cls+'" onclick="setCat(\''+c.id+'\')"><span>'+c.icon+'</span><b>'+c.name+'</b><small>'+c.count+'</small></div>';
-  }
-  document.getElementById("cats").innerHTML = html;
-  var f = "";
-  for(var j=0;j<categories.length;j++){
-    var c2 = categories[j];
-    var cls2 = activeCat==c2.id ? "active" : "";
-    f += '<button class="'+cls2+'" onclick="setCat(\''+c2.id+'\')">'+c2.icon+' '+c2.name+'</button>';
-  }
-  document.getElementById("filters").innerHTML = f;
-}
-function setCat(id){
-  activeCat = id;
-  renderCats();
-  filterData();
-  var title = "Daftar Isi Bundle 📚";
-  for(var k=0;k<categories.length;k++){ if(categories[k].id==id && id!="semua"){ title = "Isi Bundle: " + categories[k].name; } }
-  document.getElementById("listTitle").innerText = title;
-}
-function filterData(){
-  var q = document.getElementById("searchInput").value.toLowerCase();
-  var html = "";
-  var count = 0;
-  for(var i=0;i<products.length;i++){
-    var p = products[i];
-    var matchCat = (activeCat=="semua" || p.cat==activeCat);
-    var matchQ = (p.title.toLowerCase().indexOf(q) > -1 || p.desc.toLowerCase().indexOf(q) > -1);
-    if(matchCat && matchQ){
-      count++;
-      html += '<div class="card" onclick="beliBundle()"><div class="thumb" style="background:'+p.color+'">'+p.icon+'</div><div class="card-info"><h4>'+p.title+'</h4><p>'+p.desc+'</p><span class="badge">✅ Termasuk di Bundle</span> <span class="badge-pages">'+p.pages+'</span></div><div><button class="btn-beli" onclick="event.stopPropagation();beliBundle()">Beli ➜</button></div></div>';
-    }
-  }
-  document.getElementById("list").innerHTML = html;
-  if(count==0){ document.getElementById("empty").classList.remove("hidden"); } else { document.getElementById("empty").classList.add("hidden"); }
-}
-function beliBundle(){ window.location.href = LYNK; }
-function chatWA(){ window.location.href = WA_LINK; }
-document.getElementById("searchInput").addEventListener("input", filterData);
-renderCats();
-filterData();
-</script>
+<div class="section" style="text-align:center">
+<h2>🎁 Harga Bakal Naik Jadi Rp 99.000</h2>
+<p>Promo Rp 30.000 ini cuma buat 50 orang pertama hari ini. Kalau udah habis, balik ke harga normal.</p>
+<a class="btn" href="https://lynk.id/abdrrhm/vep37j3mmx8d">🛒 BELI SEKARANG - Rp 30.000</a>
+<p style="font-size:12px;color:#888">Pembayaran Aman & Otomatis via Lynk.id - QRIS, VA, E-Wallet</p>
+</div>
+
+<div class="sticky">
+<div class="harga"><s>Rp 99.000</s><b>Rp 30.000</b><span style="font-size:11px">Diskon 70% - Hari Ini</span></div>
+<a href="https://lynk.id/abdrrhm/vep37j3mmx8d">BELI SEKARANG</a>
+</div>
+
+<div class="footer">
+Worksheet Anak Pintar - by Abdrrhim<br>
+© 2026 - All Rights Reserved<br>
+Order via: lynk.id/abdrrhm/vep37j3mmx8d
+</div>
+
 </body>
 </html>
