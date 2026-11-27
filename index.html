@@ -178,8 +178,8 @@ function lihat(id){
   }
 }
 function closeModal(){ document.getElementById("modal").classList.remove("open"); }
-function beliBundle(){ window.open(LYNK, "_blank"); }
-function chatWA(){ window.open(WA_LINK, "_blank"); }
+function beliBundle(){ window.location.href = LYNK; }
+function chatWA(){ window.location.href = WA_LINK; }
 document.getElementById("searchInput").addEventListener("input", filterData);
 document.getElementById("modal").addEventListener("click", function(e){ if(e.target==this){ closeModal(); } });
 renderCats();
